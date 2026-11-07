@@ -123,3 +123,7 @@ The receipt is [24-strip-location-data-from-uploaded-originals.evidence.json](24
 - Recording `no-original-address`: started at once after a 0 s wait. Admission 56,795 MiB, final 56,826 MiB. Starting swap 1 MiB, growth 0 MiB. 2 s, exit 0.
 - Recording `delivery-scope`: started at once after a 0 s wait. Admission 56,826 MiB, final 56,873 MiB. Starting swap 1 MiB, growth 0 MiB. 2 s, exit 0.
 - Recording `no-private-paths`: started at once after a 0 s wait. Admission 56,875 MiB, final 56,906 MiB. Starting swap 1 MiB, growth 0 MiB. 2 s, exit 0.
+
+### Staging photo check, 2026-11-07
+
+An uploaded JPEG had no GPS, owner or serial-number EXIF tags in its stored original. Its date-taken tag remained. The HTTPS download matched the stored file byte for byte. The source photo's GPS data has not yet been confirmed, so this check alone does not prove removal. An earlier synthetic upload contained GPS data before saving and none afterward. Production was not deployed.
