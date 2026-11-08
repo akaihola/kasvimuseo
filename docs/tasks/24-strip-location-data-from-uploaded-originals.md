@@ -126,4 +126,4 @@ The receipt is [24-strip-location-data-from-uploaded-originals.evidence.json](24
 
 ### Staging photo check, 2026-11-07
 
-An uploaded JPEG had no GPS, owner or serial-number EXIF tags in its stored original. Its date-taken tag remained. The HTTPS download matched the stored file byte for byte. The source photo's GPS data has not yet been confirmed, so this check alone does not prove removal. An earlier synthetic upload contained GPS data before saving and none afterward. Production was not deployed.
+An uploaded JPEG had no GPS, owner or serial-number EXIF tags in its stored original. Its date-taken tag remained. The HTTPS download matched the stored file byte for byte. On 2026-11-08, Antti confirmed that the source photo contained GPS fields before upload. An earlier synthetic upload contained GPS data before saving and none afterward. Production was not deployed.
