@@ -31,10 +31,10 @@ On 2026-10-07 the maintainer decided that the iframe loader deduces the catalogu
 
       <!-- hai:{"id":"simple-3794ce84-142d-4940-ad49-71e5a16d6149","labels":["steward","security"],"createdAt":"2026-10-25T16:25:00.519Z","updatedAt":"2026-11-04T07:00:34.219Z"} -->
 
-- [ ] [22] Move Pillow, Django and sqlparse past their published advisories
+- [x] [22] Move Pillow, Django and sqlparse past their published advisories
     - Depends on: [21]
 
-      <!-- hai:{"id":"simple-e60a3f3f-8c9c-45a9-b248-71443be0c346","labels":["steward","security"],"createdAt":"2026-10-25T16:25:00.354Z","updatedAt":"2026-10-25T16:55:23.735Z"} -->
+      <!-- hai:{"id":"simple-e60a3f3f-8c9c-45a9-b248-71443be0c346","labels":["steward","security"],"createdAt":"2026-10-25T16:25:00.354Z","updatedAt":"2026-11-14T19:21:11.712Z"} -->
 
 - [x] [21] Make the app and browser suites run on NixOS with PostgreSQL tools from
   Nix
