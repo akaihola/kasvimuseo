@@ -21,9 +21,11 @@ This is a proposal. The maintainer verifies it when the strict expected failure 
 
 The receiver of task 18 exists for the regression of upstream issue 233 and for the label layout.
 The upstream fix removes the first reason only.
-Since [task 24](24-strip-location-data-from-uploaded-originals.md), the receiver also removes the private EXIF tags from every upload. Keep that job when you remove the work-around.
+Since task 24 (retired task 24), the receiver also removes the private EXIF tags from every upload. Keep that job when you remove the work-around.
 
 ## Completion checks
 
 - [ ] Issue 089 records whether the receiver stays, and why.
 - [ ] The suite passes without a strict expected failure for upstream issue 233.
+
+Retired task sources (24): `git show db1f5701c7f8d7f16ba40dd5d670ee78b91664b0:TASKS.md`.

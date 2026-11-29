@@ -5,8 +5,7 @@ This file guides contributors and coding agents. It defines writing rules and po
 [TASKS.md](TASKS.md) tracks the work.
 
 Read the rules at the bottom of `TASKS.md` before changing issue status.
-Completed work stays unchecked until the user explicitly accepts it.
-Tests and deployment are not acceptance.
+Completion follows the repository class and shared tracker rules.
 
 ## How to write here
 

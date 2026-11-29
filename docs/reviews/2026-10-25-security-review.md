@@ -1,6 +1,6 @@
 # Security review of the kasvimuseo app, 2026-10-25
 
-This report is for the maintainer, the contributors and the steward. It records the first security review of the application code ([task 20]). It ranks the findings by impact and likelihood, rechecks the three kasvimuseo findings of the kasvimuseo-deployment review of 2026-10-21, and drafts one issue for each fix worth making. Start with [Do these first](#do-these-first). Nobody changed code, used a credential or sent a request to the live site during the review.
+This report is for the maintainer, the contributors and the steward. It records the first security review of the application code (task 20 (retired task 20)). It ranks the findings by impact and likelihood, rechecks the three kasvimuseo findings of the kasvimuseo-deployment review of 2026-10-21, and drafts one issue for each fix worth making. Start with [Do these first](#do-these-first). Nobody changed code, used a credential or sent a request to the live site during the review.
 
 ## Urgent
 
@@ -319,7 +319,7 @@ See [Dependencies](#dependencies).
 - The scans printed value shapes, never values. The rotated admin password and the old secrets never reached the review output.
 - A provider safety check stopped one response of the first session; see [Not reviewed](#not-reviewed). The maintainer then asked for this defensive write-up, without attack details.
 - The review made one read request to GitHub (`git ls-remote`) and asked PyPI and OSV for advisories. It made no request to the live site, ran no test suite and started no service.
-- [Task 20] records the memory readings of each heavy command.
+- Task 20 (retired task 20) records the memory readings of each heavy command.
 
 ## Notes without an issue
 
@@ -561,7 +561,6 @@ Checks:
 
 - The verify play of kasvimuseo-deployment.
 
-[task 20]: ../tasks/20-security-scan-of-the-kasvimuseo-app-login-authorization-uploads-templa.md
 [task 19]: ../tasks/19-remove-the-orientation-work-around.md
 [TASKS.md]: ../../TASKS.md
 [issue 052]: ../issues/052-saving-the-label-editor-does-nothing-without-an-admin-cookie.rst
@@ -614,3 +613,5 @@ Checks:
 [K8]: #k8-audit-the-locks-for-advisories-every-week
 [KD1]: #kd1-deploy-k1-and-k4-and-clean-the-originals
 [KD2]: #kd2-confirm-that-the-media-host-serves-images-only
+
+Retired task sources (20): `git show db1f5701c7f8d7f16ba40dd5d670ee78b91664b0:TASKS.md`.
