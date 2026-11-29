@@ -19,6 +19,9 @@ On 2026-10-07 the maintainer decided that the iframe loader deduces the catalogu
 
 ## In Progress
 
+- [~] [*] Apply vault 475 completion rules and retire finished records
+      <!-- hai:{"id":"simple-9231a565-7056-4ad6-aebe-73318be68e6b","createdAt":"2026-11-29T18:02:09.933Z","updatedAt":"2026-11-29T18:02:09.933Z"} -->
+
 ## Completed / Accepted
 
 - [x] [24] Strip location data from uploaded originals
